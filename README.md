@@ -36,12 +36,6 @@ Software & Automation Engineer at Stellantis, delivering enterprise-scale automa
 
 <h2 align="left">📈 GitHub Stats</h2>
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=GabrielLucasSousa&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielLucasSousa&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="top langs" />
-</div>
-
-<br>
 
 <div align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielLucasSousa&theme=tokyonight&hide_border=true" height="165" alt="streak" />
