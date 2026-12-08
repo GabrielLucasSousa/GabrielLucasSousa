@@ -42,11 +42,6 @@ Software & Automation Engineer at Stellantis, delivering enterprise-scale automa
 
 <h2 align="left">🏆 GitHub Trophies & Activity</h2>
 
-<div align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=GabrielLucasSousa&theme=tokyonight&no-frame=true&column=7&margin-w=4&margin-h=4" alt="trophies" />
-</div>
-
-<br>
 
 <div align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielLucasSousa&theme=tokyonight&hide_border=true" height="165" alt="streak" />
