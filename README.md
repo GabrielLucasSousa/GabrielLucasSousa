@@ -1,6 +1,14 @@
+<img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="coding animation" />
+
 <h1 align="left">Hey there 👋</h1>
 
 ###
+
+<p align="left">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1E76BD&width=650&lines=Software+%26+Automation+Engineer+%F0%9F%A4%96;Enterprise+Automation+%7C+Data+%7C+AI+%E2%9A%A1;Open+to+international+opportunities+%F0%9F%8C%8E" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="left">Software & Automation Engineer at Stellantis | AI & Digital Transformation Enthusiast</p>
 
@@ -18,7 +26,7 @@ Software & Automation Engineer at Stellantis, delivering enterprise-scale automa
 
 🚀 **What I Do**
 - **Enterprise Automation:** scalable solutions with Power Automate, Power Apps, Python, and REST APIs
-- **Data & Analytics:** Power BI dashboards and SQL-integrated data solutions for operational and strategic decisions
+- **Data & Analytics:** Databricks pipelines, Power BI dashboards, and SQL-integrated data solutions for operational and strategic decisions
 - **AI & Workflows:** intelligent workflows connecting AI, automation, and core business apps
 - **QA & Reliability:** validation frameworks with Python and Selenium
 - **Governance & Transformation:** digital transformation with a focus on efficiency, scalability, and standards
@@ -34,8 +42,13 @@ Software & Automation Engineer at Stellantis, delivering enterprise-scale automa
 
 ###
 
-<h2 align="left">📈 GitHub Stats</h2>
+<h2 align="left">🏆 GitHub Trophies & Activity</h2>
 
+<div align="left">
+  <img src="https://github-profile-trophy.vercel.app/?username=GabrielLucasSousa&theme=tokyonight&no-frame=true&column=7&margin-w=4&margin-h=4" alt="trophies" />
+</div>
+
+<br>
 
 <div align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielLucasSousa&theme=tokyonight&hide_border=true" height="165" alt="streak" />
@@ -43,62 +56,53 @@ Software & Automation Engineer at Stellantis, delivering enterprise-scale automa
 
 ###
 
-<h2 align="left">🛠️ I code with</h2>
+<h2 align="left">🛠️ Tech Stack</h2>
 
 ###
 
-<p align="left"><b>Languages, Frameworks & QA:</b></p>
+<p align="left"><b>Languages</b></p>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="40" alt="selenium" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="c++" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3" />
+  <img src="https://skillicons.dev/icons?i=python,js,java,cpp,c" height="48" alt="Languages" />
 </div>
 
 <br>
 
-<p align="left"><b>Power Platform & Enterprise Automation:</b></p>
+<p align="left"><b>Backend & Web</b></p>
 <div align="left">
-  <img src="https://img.shields.io/badge/Power%20Automate-0078D4?style=for-the-badge&logo=powerautomate&logoColor=white" height="38" alt="Power Automate" />
-  <img width="8" />
-  <img src="https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white" height="38" alt="Power Apps" />
-  <img width="8" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="38" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,html,css" height="48" alt="Backend and Web" />
 </div>
 
 <br>
 
-<p align="left"><b>Databases & Cloud Storage:</b></p>
+<p align="left"><b>QA & Tools</b></p>
 <div align="left">
-  <img src="https://img.shields.io/badge/SQL%20Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="38" alt="SQL Server" />
-  <img width="8" />
-  <img src="https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" height="38" alt="SharePoint" />
+  <img src="https://skillicons.dev/icons?i=selenium,git,idea,figma" height="48" alt="QA and Tools" />
 </div>
 
 <br>
 
-<p align="left"><b>Tools & Versioning:</b></p>
+<p align="left"><b>Data & Databases</b></p>
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/databricks.svg" height="44" alt="Databricks" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/postgresql.svg" height="44" alt="PostgreSQL" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-sql-server.svg" height="44" alt="SQL Server" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-sharepoint.svg" height="44" alt="SharePoint" />
+</div>
+
+<br>
+
+<p align="left"><b>Power Platform & Automation (RPA)</b></p>
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-power-automate.svg" height="44" alt="Power Automate" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-powerapps.svg" height="44" alt="Power Apps" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/microsoft-power-bi.svg" height="44" alt="Power BI" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://files.blueprism.com/uploads/resources/SSC-blueprism-2col-logo-rgb-updated-whitespace.svg" height="40" alt="Blue Prism" />
 </div>
 
 ###
