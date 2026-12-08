@@ -1,9 +1,10 @@
-
-<h1 align="left">Hey there👋</h1>
+<h1 align="left">Hey there 👋</h1>
 
 ###
 
 <p align="left">Software & Automation Engineer at Stellantis | AI & Digital Transformation Enthusiast</p>
+
+<p align="left">🌎 Open to international opportunities · Available for relocation</p>
 
 ###
 
@@ -12,36 +13,43 @@
 ###
 
 <p align="left">
-Software & Automation Engineer at Stellantis, focused on delivering enterprise-scale automation, software solutions, and data-driven products that generate measurable business impact across Brazil, Argentina, and Chile.<br><br>
-
-🚀 <b>What I Do:</b><br>
-• Enterprise Automation: Design and build scalable solutions using Power Automate, Power Apps, Python, and REST APIs.<br>
-• Data & Analytics: Develop Power BI dashboards and data solutions integrated with SQL for operational and strategic decision-making.<br>
-• AI & Workflows: Create intelligent workflows connecting AI, automation, and core business applications.<br>
-• QA & Reliability: Build QA and validation frameworks using Python and Selenium.<br>
-• Governance & Transformation: Support digital transformation initiatives with a strong focus on efficiency, scalability, and standards.<br><br>
-
-🛠️ <b>Tech Stack:</b><br>
-• Low-Code & Data: Power Platform (Apps, Automate, BI), SharePoint, SQL, Data Engineering.<br>
-• Languages & Automation: Python, C, C++, Java, Regex, REST APIs, Selenium.<br>
-• Frameworks & Tools: FastAPI, Flask, Git, Workflow Orchestration, Figma.<br><br>
-
-📊 <b>Impact in Numbers:</b><br>
-⚡ Promoted from Intern to Engineer in only 7 months due to high project impact.<br>
-📉 +60% reduction in manual operational activities.<br>
-🌎 Delivered cross-border solutions supporting operations across South America.<br><br>
-
-🌱 <b>Currently:</b><br>
-💡 Exploring AI-powered automation and intelligent business solutions.<br>
-📚 Pursuing a Computer Engineering degree while working full-time in enterprise technology.<br><br>
-
-📫 <b>Reach me at:</b><br>
-LinkedIn: <a href="https://linkedin.com/in/gabriellucassousa/">linkedin.com/in/gabriellucassousa</a><br>
-Email: gabriel172586@gmail.com
+Software & Automation Engineer at Stellantis, delivering enterprise-scale automation and data-driven products with measurable business impact across Brazil, Argentina, and Chile.
 </p>
 
+🚀 **What I Do**
+- **Enterprise Automation:** scalable solutions with Power Automate, Power Apps, Python, and REST APIs
+- **Data & Analytics:** Power BI dashboards and SQL-integrated data solutions for operational and strategic decisions
+- **AI & Workflows:** intelligent workflows connecting AI, automation, and core business apps
+- **QA & Reliability:** validation frameworks with Python and Selenium
+- **Governance & Transformation:** digital transformation with a focus on efficiency, scalability, and standards
+
+📊 **Impact in Numbers**
+- ⚡ Promoted from Intern to Engineer in only **7 months** due to high project impact
+- 📉 **+60%** reduction in manual operational activities
+- 🌎 Delivered cross-border solutions supporting operations across South America
+
+🌱 **Currently**
+- 💡 Exploring AI-powered automation and intelligent business solutions
+- 📚 Pursuing a Computer Engineering degree while working full-time in enterprise technology
+
 ###
-<h2 align="left">I code with</h2>
+
+<h2 align="left">📈 GitHub Stats</h2>
+
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=GabrielLucasSousa&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielLucasSousa&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="top langs" />
+</div>
+
+<br>
+
+<div align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GabrielLucasSousa&theme=tokyonight&hide_border=true" height="165" alt="streak" />
+</div>
+
+###
+
+<h2 align="left">🛠️ I code with</h2>
 
 ###
 
@@ -97,4 +105,17 @@ Email: gabriel172586@gmail.com
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma" />
+</div>
+
+###
+
+<h2 align="left">📫 Reach me</h2>
+
+<div align="left">
+  <a href="https://linkedin.com/in/gabriellucassousa/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gabriel172586@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Email" />
+  </a>
 </div>
